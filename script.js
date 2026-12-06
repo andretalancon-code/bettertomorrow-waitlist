@@ -1,22 +1,22 @@
 /**
  * Google Form submission config.
  *
- * Replace the placeholders with the real values before publishing
- * this page to GitHub Pages.
+ * Posts to:
+ *   https://docs.google.com/forms/d/e/<formId>/formResponse
  *
- * formId: the public form ID from the URL
- *   https://docs.google.com/forms/d/e/FORM_ID/viewform
- *
- * entries: the entry.XXXXXXXX name of each question, copied from
- *   the form HTML (inspect each input's name attribute).
+ * entries: the entry.XXXXXXXX name of each question.
+ * Goal values must match the form choices exactly:
+ *   "Photo calorie scan", "Workout plan", "Diet plan with recipes",
+ *   "Walk tracking", "Something else"
+ * hasIphone values must be exactly "Yes" or "No".
  */
 const CONFIG = {
-  formId: "YOUR_GOOGLE_FORM_ID",
+  formId: "1FAIpQLSfi-HrA6pE3GRi4l9PQNH-zDQMl2OKzE8WU1DePuXfp051uAw",
   entries: {
-    email: "entry.XXXXXXXX",
-    firstName: "entry.XXXXXXXX",
-    goal: "entry.XXXXXXXX",
-    hasIphone: "entry.XXXXXXXX",
+    email: "entry.612255778",
+    firstName: "entry.1912670892",
+    goal: "entry.1315648566",
+    hasIphone: "entry.200953441",
   },
 };
 
